@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="cinetpi" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/cinetpi" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/cinetpi" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+			<Add directory="headers" />
+		</Compiler>
+		<Unit filename="main.cpp" />
+		<Unit filename="src/ArchivoFuncion.cpp" />
+		<Unit filename="src/ArchivoPelicula.cpp" />
+		<Unit filename="src/ArchivoSala.cpp" />
+		<Unit filename="src/ArchivoVenta.cpp" />
+		<Unit filename="src/Cliente.cpp" />
+		<Unit filename="src/DetalleVenta.cpp" />
+		<Unit filename="src/Fecha.cpp" />
+		<Unit filename="src/Funcion.cpp" />
+		<Unit filename="src/Funciones.cpp" />
+		<Unit filename="src/Genero.cpp" />
+		<Unit filename="src/Informes.cpp" />
+		<Unit filename="src/MetodoPago.cpp" />
+		<Unit filename="src/Pelicula.cpp" />
+		<Unit filename="src/Sala.cpp" />
+		<Unit filename="src/Ticket.cpp" />
+		<Unit filename="src/TipoSala.cpp" />
+		<Unit filename="src/Venta.cpp" />
+		<Unit filename="headers/ArchivoFuncion.h" />
+		<Unit filename="headers/ArchivoPelicula.h" />
+		<Unit filename="headers/ArchivoSala.h" />
+		<Unit filename="headers/ArchivoVenta.h" />
+		<Unit filename="headers/Cliente.h" />
+		<Unit filename="headers/DetalleVenta.h" />
+		<Unit filename="headers/Fecha.h" />
+		<Unit filename="headers/Funcion.h" />
+		<Unit filename="headers/Funciones.h" />
+		<Unit filename="headers/Genero.h" />
+		<Unit filename="headers/Informes.h" />
+		<Unit filename="headers/MetodoPago.h" />
+		<Unit filename="headers/Pelicula.h" />
+		<Unit filename="headers/Sala.h" />
+		<Unit filename="headers/Ticket.h" />
+		<Unit filename="headers/TipoSala.h" />
+		<Unit filename="headers/Venta.h" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

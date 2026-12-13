@@ -1,0 +1,191 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="cine-clases" name="Diagrama de clases actualizado">
+    <mxGraphModel dx="2011" dy="1419" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="1450" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="genero" parent="1" style="swimlane;html=1;startSize=28;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;" value="&lt;b&gt;Genero&lt;/b&gt;" vertex="1">
+          <mxGeometry height="206" width="310" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="genero_p0" parent="genero" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="idGenero: int&lt;br&gt;descripcion: char[30]" vertex="1">
+          <mxGeometry height="40" width="310" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="genero_p1" parent="genero" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="Genero()&lt;br&gt;getGenero(): int&lt;br&gt;setGenero(valor: int): void&lt;br&gt;getDescripcion(): const char*&lt;br&gt;setDescripcion(valor: const char*): void&lt;br&gt;cargar(): void&lt;br&gt;mostrar(): void&lt;br&gt;{static} nombre(idGenero: int): const char*&lt;br&gt;{static} mostrarGeneros(): void" vertex="1">
+          <mxGeometry height="138" width="310" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="genero_l1" parent="genero" style="line;html=1;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="8" width="310" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="tiposala_enum" parent="1" style="swimlane;html=1;startSize=42;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;" value="&lt;b&gt;TipoSala&lt;/b&gt;&lt;br&gt;«enumeration»" vertex="1">
+          <mxGeometry height="96" width="310" x="40" y="552" as="geometry" />
+        </mxCell>
+        <mxCell id="tiposala_enum_p0" parent="tiposala_enum" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="DOS_D = 1&lt;br&gt;TRES_D = 2&lt;br&gt;VIP = 3" vertex="1">
+          <mxGeometry height="54" width="310" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="tiposala_clase" parent="1" style="swimlane;html=1;startSize=28;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;dashed=1;" value="&lt;b&gt;TipoSala&lt;/b&gt;" vertex="1">
+          <mxGeometry height="178" width="310" x="40" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="tiposala_clase_p0" parent="tiposala_clase" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="idTipo: int&lt;br&gt;descripcion: char[30]" vertex="1">
+          <mxGeometry height="40" width="310" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="tiposala_clase_p1" parent="tiposala_clase" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="TipoSala()&lt;br&gt;getTipo(): int&lt;br&gt;setTipo(valor: int): void&lt;br&gt;getDescripcion(): const char*&lt;br&gt;setDescripcion(valor: const char*): void&lt;br&gt;cargar(): void&lt;br&gt;mostrar(): void" vertex="1">
+          <mxGeometry height="110" width="310" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="tiposala_clase_l1" parent="tiposala_clase" style="line;html=1;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="8" width="310" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="pelicula" parent="1" style="swimlane;html=1;startSize=28;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;" value="&lt;b&gt;Pelicula&lt;/b&gt;" vertex="1">
+          <mxGeometry height="304" width="310" x="460" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pelicula_p0" parent="pelicula" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="idPelicula: int&lt;br&gt;titulo: char[50]&lt;br&gt;idGenero: int&lt;br&gt;duracionMinutos: int&lt;br&gt;eliminado: bool" vertex="1">
+          <mxGeometry height="82" width="310" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="pelicula_p1" parent="pelicula" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="Pelicula()&lt;br&gt;getIDPelicula(): int&lt;br&gt;getTitulo(): const char*&lt;br&gt;getIDGenero(): int&lt;br&gt;getDuracionMinutos(): int&lt;br&gt;getEliminado(): bool&lt;br&gt;setIDPelicula(valor: int): void&lt;br&gt;setTitulo(valor: const char*): void&lt;br&gt;setIDGenero(valor: int): void&lt;br&gt;setDuracionMinutos(valor: int): void&lt;br&gt;setEliminado(valor: bool): void&lt;br&gt;cargar(id: int): void&lt;br&gt;mostrar(): void" vertex="1">
+          <mxGeometry height="194" width="310" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="pelicula_l1" parent="pelicula" style="line;html=1;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="8" width="310" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="sala" parent="1" style="swimlane;html=1;startSize=28;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;" value="&lt;b&gt;Sala&lt;/b&gt;" vertex="1">
+          <mxGeometry height="276" width="310" x="460" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="sala_p0" parent="sala" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="idSala: int&lt;br&gt;capacidad: int&lt;br&gt;idTipo: int&lt;br&gt;eliminado: bool" vertex="1">
+          <mxGeometry height="68" width="310" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="sala_p1" parent="sala" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="Sala()&lt;br&gt;getIDSala(): int&lt;br&gt;getCapacidad(): int&lt;br&gt;getIDTipo(): int&lt;br&gt;getEliminado(): bool&lt;br&gt;setIDSala(valor: int): void&lt;br&gt;setCapacidad(valor: int): void&lt;br&gt;setIDTipo(valor: int): void&lt;br&gt;setEliminado(valor: bool): void&lt;br&gt;cargar(id: int): void&lt;br&gt;mostrar(): void&lt;br&gt;mostrarTipos(): void" vertex="1">
+          <mxGeometry height="180" width="310" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="sala_l1" parent="sala" style="line;html=1;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="8" width="310" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="fecha" parent="1" style="swimlane;html=1;startSize=28;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;" value="&lt;b&gt;Fecha&lt;/b&gt;" vertex="1">
+          <mxGeometry height="276" width="310" x="460" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="fecha_p0" parent="fecha" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="dia: int&lt;br&gt;mes: int&lt;br&gt;anio: int&lt;br&gt;horaFuncion: int" vertex="1">
+          <mxGeometry height="68" width="310" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="fecha_p1" parent="fecha" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="Fecha()&lt;br&gt;getDia(): int&lt;br&gt;getMes(): int&lt;br&gt;getAnio(): int&lt;br&gt;getHoraFuncion(): int&lt;br&gt;setDia(valor: int): void&lt;br&gt;setMes(valor: int): void&lt;br&gt;setAnio(valor: int): void&lt;br&gt;setHoraFuncion(valor: int): void&lt;br&gt;esAnterior(otra: Fecha): bool&lt;br&gt;cargar(): void&lt;br&gt;mostrar(): void" vertex="1">
+          <mxGeometry height="180" width="310" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="fecha_l1" parent="fecha" style="line;html=1;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="8" width="310" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="funcion" parent="1" style="swimlane;html=1;startSize=28;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;" value="&lt;b&gt;Funcion&lt;/b&gt;" vertex="1">
+          <mxGeometry height="388" width="340" x="900" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="funcion_p0" parent="funcion" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="idFuncion: int&lt;br&gt;idPelicula: int&lt;br&gt;idSala: int&lt;br&gt;fechaFuncion: Fecha&lt;br&gt;asientosVendidos: int&lt;br&gt;asientos[30]: bool&lt;br&gt;eliminado: bool" vertex="1">
+          <mxGeometry height="110" width="340" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="funcion_p1" parent="funcion" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="Funcion()&lt;br&gt;getIDFuncion(): int&lt;br&gt;getIDPelicula(): int&lt;br&gt;getIDSala(): int&lt;br&gt;getFechaFuncion(): Fecha&lt;br&gt;getAsientosVendidos(): int&lt;br&gt;getAsientoOcupado(numero: int): bool&lt;br&gt;getEliminado(): bool&lt;br&gt;setIDFuncion(valor: int): void&lt;br&gt;setIDPelicula(valor: int): void&lt;br&gt;setIDSala(valor: int): void&lt;br&gt;setFechaFuncion(valor: Fecha): void&lt;br&gt;setAsientos(valor: int): void&lt;br&gt;setAsientoOcupado(numero: int, valor: bool): void&lt;br&gt;setEliminado(valor: bool): void&lt;br&gt;cargar(id, arcPeli&amp;amp;, arcSala&amp;amp;): void&lt;br&gt;mostrar(): void" vertex="1">
+          <mxGeometry height="250" width="340" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="funcion_l1" parent="funcion" style="line;html=1;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="8" width="340" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="venta" parent="1" style="swimlane;html=1;startSize=28;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;" value="&lt;b&gt;Venta&lt;/b&gt;" vertex="1">
+          <mxGeometry height="472" width="340" x="900" y="940" as="geometry" />
+        </mxCell>
+        <mxCell id="venta_p0" parent="venta" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="idTicket: int  ← ID de venta&lt;br&gt;idFuncion: int&lt;br&gt;idPelicula: int&lt;br&gt;idSala: int&lt;br&gt;idGenero: int&lt;br&gt;asiento: int&lt;br&gt;precio: float&lt;br&gt;fechaFuncion: Fecha&lt;br&gt;eliminado: bool" vertex="1">
+          <mxGeometry height="138" width="340" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="venta_p1" parent="venta" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="Venta()&lt;br&gt;getIDVenta(): int&lt;br&gt;getIDFuncion(): int&lt;br&gt;getIDPelicula(): int&lt;br&gt;getIDSala(): int&lt;br&gt;getIDGenero(): int&lt;br&gt;getAsiento(): int&lt;br&gt;getPrecio(): float&lt;br&gt;getFechaFuncion(): Fecha&lt;br&gt;getEliminado(): bool&lt;br&gt;setIDVenta(valor: int): void&lt;br&gt;setIDFuncion(valor: int): void&lt;br&gt;setIDPelicula(valor: int): void&lt;br&gt;setIDSala(valor: int): void&lt;br&gt;setIDGenero(valor: int): void&lt;br&gt;setAsiento(valor: int): void&lt;br&gt;setPrecio(valor: float): void&lt;br&gt;setFechaFuncion(valor: Fecha): void&lt;br&gt;setEliminado(valor: bool): void&lt;br&gt;cargar(): void&lt;br&gt;mostrar(): void" vertex="1">
+          <mxGeometry height="306" width="340" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="venta_l1" parent="venta" style="line;html=1;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="8" width="340" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_pelicula" parent="1" style="swimlane;html=1;startSize=28;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;" value="&lt;b&gt;ArchivoPelicula&lt;/b&gt;" vertex="1">
+          <mxGeometry height="290" width="350" x="1370" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_pelicula_p0" parent="archivo_pelicula" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="nombreArchivo: char[50]" vertex="1">
+          <mxGeometry height="26" width="350" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_pelicula_p1" parent="archivo_pelicula" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="ArchivoPelicula(nombre: const char*)&lt;br&gt;leerRegistro(pos: int): Pelicula&lt;br&gt;escribirRegistro(reg: Pelicula): bool&lt;br&gt;modificarRegistro(reg: Pelicula, pos: int): bool&lt;br&gt;buscarPorID(id: int): int&lt;br&gt;alta(): void&lt;br&gt;bajaLogica(id: int): bool&lt;br&gt;listarTodos(): void&lt;br&gt;modificarPorId(id: int): bool&lt;br&gt;listarPorTitulo(): void&lt;br&gt;listarPorDuracion(): void&lt;br&gt;listarPorGenero(): void&lt;br&gt;consultarGenero(idGenero: int): void&lt;br&gt;consultarTitulo(texto: const char*): void&lt;br&gt;peliPorGenero(): void&lt;br&gt;contarRegistros(): int" vertex="1">
+          <mxGeometry height="236" width="350" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_pelicula_l1" parent="archivo_pelicula" style="line;html=1;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="8" width="350" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_funcion" parent="1" style="swimlane;html=1;startSize=28;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;" value="&lt;b&gt;ArchivoFuncion&lt;/b&gt;" vertex="1">
+          <mxGeometry height="346" width="350" x="1370" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_funcion_p0" parent="archivo_funcion" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="nombreArchivo: char[50]" vertex="1">
+          <mxGeometry height="26" width="350" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_funcion_p1" parent="archivo_funcion" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="ArchivoFuncion(nombre: const char*)&lt;br&gt;leerRegistro(pos: int): Funcion&lt;br&gt;escribirRegistro(reg: Funcion): bool&lt;br&gt;modificarRegistro(reg: Funcion, pos: int): bool&lt;br&gt;buscarPorID(id: int): int&lt;br&gt;alta(arcPeli&amp;amp;, arcSala&amp;amp;): void&lt;br&gt;bajaLogica(id: int): bool&lt;br&gt;modificarPorId(id, arcPeli&amp;amp;, arcSala&amp;amp;): bool&lt;br&gt;listarTodos(): void&lt;br&gt;contarRegistros(): int&lt;br&gt;contarTodos(): int&lt;br&gt;listarPorFecha(): void&lt;br&gt;consultarPorPelicula(): void&lt;br&gt;consultarPorSala(): void&lt;br&gt;consultarPorFecha(): void&lt;br&gt;listarPorPelicula(idPelicula: int): void&lt;br&gt;venderAsiento(idFuncion, asiento, capacidad): bool&lt;br&gt;liberarAsiento(idFuncion, asiento): bool&lt;br&gt;maxAsientoOcupadoPorSala(idSala: int): int&lt;br&gt;listarPorVentas(): void" vertex="1">
+          <mxGeometry height="292" width="350" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_funcion_l1" parent="archivo_funcion" style="line;html=1;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="8" width="350" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_sala" parent="1" style="swimlane;html=1;startSize=28;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;" value="&lt;b&gt;ArchivoSala&lt;/b&gt;" vertex="1">
+          <mxGeometry height="220" width="350" x="1370" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_sala_p0" parent="archivo_sala" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="nombreArchivo: char[50]" vertex="1">
+          <mxGeometry height="26" width="350" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_sala_p1" parent="archivo_sala" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="ArchivoSala(nombre: const char*)&lt;br&gt;leerRegistro(pos: int): Sala&lt;br&gt;escribirRegistro(reg: Sala): bool&lt;br&gt;modificarRegistro(reg: Sala, pos: int): bool&lt;br&gt;buscarPorID(id: int): int&lt;br&gt;alta(): void&lt;br&gt;bajaLogica(id: int): bool&lt;br&gt;listarTodos(): void&lt;br&gt;contarRegistros(): int&lt;br&gt;modificarPorId(id, arcFuncion&amp;amp;): bool&lt;br&gt;listarPorCapacidad(): void" vertex="1">
+          <mxGeometry height="166" width="350" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_sala_l1" parent="archivo_sala" style="line;html=1;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="8" width="350" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_venta" parent="1" style="swimlane;html=1;startSize=28;fontStyle=0;fontSize=13;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1.5;collapsible=0;fontFamily=Courier New;fontColor=#000000;" value="&lt;b&gt;ArchivoVenta&lt;/b&gt;" vertex="1">
+          <mxGeometry height="234" width="350" x="1370" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_venta_p0" parent="archivo_venta" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="nombreArchivo: char[50]" vertex="1">
+          <mxGeometry height="26" width="350" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_venta_p1" parent="archivo_venta" style="text;html=1;align=left;verticalAlign=top;spacingLeft=6;spacingTop=2;fontSize=11;fontFamily=Courier New;fontColor=#000000;" value="ArchivoVenta(nombre: const char*)&lt;br&gt;leerRegistro(pos: int): Venta&lt;br&gt;escribirRegistro(reg: Venta): bool&lt;br&gt;modificarRegistro(reg: Venta, pos: int): bool&lt;br&gt;buscarPorID(id: int): int&lt;br&gt;contarTodos(): int&lt;br&gt;leerTodos(destino: Venta*, maximo: int): int&lt;br&gt;alta(): void&lt;br&gt;bajaLogica(id: int): bool&lt;br&gt;listarTodos(): void&lt;br&gt;listarPorMonto(): void&lt;br&gt;consultarPorFuncion(): void" vertex="1">
+          <mxGeometry height="180" width="350" y="54" as="geometry" />
+        </mxCell>
+        <mxCell id="archivo_venta_l1" parent="archivo_venta" style="line;html=1;strokeColor=#000000;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="8" width="350" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="genero" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;startSize=14;endSize=10;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;fontFamily=Courier New;fontColor=#000000;exitX=1.0;exitY=0.534;exitPerimeter=0;entryX=0.0;entryY=0.3618;entryPerimeter=0;" target="pelicula" value="idGenero">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="tiposala_enum" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;startSize=14;endSize=10;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;fontFamily=Courier New;fontColor=#000000;exitX=1.0;exitY=0.5;exitPerimeter=0;entryX=0.0;entryY=0.5072;entryPerimeter=0;" target="sala" value="idTipo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="pelicula" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;startSize=14;endSize=10;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;fontFamily=Courier New;fontColor=#000000;exitX=1.0;exitY=0.5921;exitPerimeter=0;entryX=0.0;entryY=0.1546;entryPerimeter=0;" target="funcion" value="idPelicula">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="220" />
+              <mxPoint x="830" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="sala" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;startSize=14;endSize=10;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;fontFamily=Courier New;fontColor=#000000;exitX=1.0;exitY=0.5072;exitPerimeter=0;entryX=0.0;entryY=0.5155;entryPerimeter=0;" target="funcion" value="idSala">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="funcion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=none;endArrow=none;startSize=14;endSize=10;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;fontFamily=Courier New;fontColor=#000000;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" target="venta" value="idFuncion">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="funcion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=diamondThin;startFill=1;endArrow=none;startSize=14;endSize=10;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;fontFamily=Courier New;fontColor=#000000;exitX=0.0;exitY=0.9278;exitPerimeter=0;entryX=1.0;entryY=0.2174;entryPerimeter=0;" target="fecha" value="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="760" />
+              <mxPoint x="840" y="900" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="venta" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=diamondThin;startFill=1;endArrow=none;startSize=14;endSize=10;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;fontFamily=Courier New;fontColor=#000000;exitX=0.0;exitY=0.2119;exitPerimeter=0;entryX=1.0;entryY=0.7246;entryPerimeter=0;" target="fecha" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="archivo_funcion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;startArrow=none;endArrow=open;endFill=0;startSize=14;endSize=10;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;fontFamily=Courier New;fontColor=#000000;exitX=0.0;exitY=0.5202;exitPerimeter=0;entryX=1.0;entryY=0.4639;entryPerimeter=0;" target="funcion" value="gestiona">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="archivo_venta" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;startArrow=none;endArrow=open;endFill=0;startSize=14;endSize=10;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;fontFamily=Courier New;fontColor=#000000;exitX=0.0;exitY=0.4274;exitPerimeter=0;entryX=1.0;entryY=0.6356;entryPerimeter=0;" target="venta" value="gestiona">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="archivo_funcion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;startArrow=none;endArrow=open;endFill=0;startSize=14;endSize=10;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;fontFamily=Courier New;fontColor=#000000;exitX=0.5;exitY=0.0;exitPerimeter=0;entryX=0.5;entryY=1.0;entryPerimeter=0;" target="archivo_pelicula" value="usa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="archivo_funcion" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;startArrow=none;endArrow=open;endFill=0;startSize=14;endSize=10;strokeColor=#000000;strokeWidth=1.5;fontSize=11;labelBackgroundColor=#ffffff;fontFamily=Courier New;fontColor=#000000;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" target="archivo_sala" value="usa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

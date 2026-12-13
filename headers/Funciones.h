@@ -1,0 +1,23 @@
+#pragma once
+class ArchivoPelicula;
+class ArchivoVenta;
+class ArchivoSala;
+class ArchivoFuncion;
+void leerTexto(char *destino, int tam);
+int leerEntero();
+float leerReal();
+const char* nombreTipoSala(int idTipo);
+void venderEntradas(ArchivoPelicula &arcPeli, ArchivoVenta &arcVentas, ArchivoFuncion &arcFuncion, ArchivoSala &arcSala);
+void modificarVenta(ArchivoVenta &arcVentas, ArchivoFuncion &arcFuncion, ArchivoSala &arcSala);
+void menuPeliculas(ArchivoPelicula &arcPeli, ArchivoFuncion &arcFuncion);
+void menuSalas(ArchivoSala &arcSala, ArchivoFuncion &arcFuncion);
+void menuFunciones(ArchivoFuncion &arcFuncion, ArchivoPelicula &arcPeli, ArchivoSala &arcSala);
+void menuVentas(ArchivoPelicula &arcPeli, ArchivoFuncion &arcFuncion, ArchivoVenta &arcVentas, ArchivoSala &arcSala);
+void menuListados(ArchivoPelicula &arcPeli, ArchivoSala &arcSala, ArchivoFuncion &arcFuncion, ArchivoVenta &arcVentas);
+void menuConfiguraciones();
+void menuCopiaSeguridad();
+void menuConsultas(ArchivoPelicula &arcPeli, ArchivoFuncion &arcFuncion, ArchivoVenta &arcVentas);
+void menuRestaurar();
+bool copiarBinario(const char* origen, const char* destino);
+bool confirmarAleatorio();
+bool confirmarVenta(float total);
