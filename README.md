@@ -24,7 +24,7 @@ Los datos se guardan en archivos binarios (`.dat`).
 
 ## Diagrama de clases
 
-![Diagrama de clases](others/diagramaCinev2.png)
+![Diagrama de clases](others/diagramapng.drawio.png)
 
 ## Integrantes
 
