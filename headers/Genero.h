@@ -2,6 +2,16 @@
 #include <cstring>
 #include "Funciones.h"
 
+enum TipoGenero {
+    ACCION = 1,
+    COMEDIA = 2,
+    DRAMA = 3,
+    TERROR = 4,
+    CIENCIA_FICCION = 5,
+    ANIMACION = 6,
+    OTRO = 7
+};
+
 class Genero {
 public:
 	Genero();

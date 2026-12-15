@@ -52,6 +52,7 @@ static bool pedirRango(Fecha &desde, Fecha &hasta)
 
 static void recaudacionPorPelicula(ArchivoPelicula &arcPeli, ArchivoVenta &arcVentas, Fecha desde, Fecha hasta)
 {
+
     int total = arcVentas.contarTodos();
     if(total <= 0)
     {
@@ -146,14 +147,13 @@ static void recaudacionPorPelicula(ArchivoPelicula &arcPeli, ArchivoVenta &arcVe
 
         Pelicula peli = arcPeli.leerRegistro(posPeli);
 
-        cout << peli.getTitulo() << "\t" << Genero::nombre(peli.getIDGenero())
+       cout << peli.getTitulo() << "\t" << Genero::nombre(peli.getIDGenero())
              << "\t$ " << recaudaciones[i] << "\t" << entradas[i] << endl;
-
         totalEntradas += entradas[i];
         totalRecaudado += recaudaciones[i];
     }
 
-    cout << "TOTAL\t\t$ " << totalRecaudado << "\t" << totalEntradas << endl;
+   cout << "TOTAL\t\t$ " << totalRecaudado << "\t" << totalEntradas << endl;
 
     delete[] ids;
     delete[] entradas;
@@ -477,7 +477,7 @@ void menuInformes(ArchivoPelicula &arcPeli, ArchivoSala &arcSala, ArchivoFuncion
     do
     {
         system("cls");
-        cout << "        MENU INFORMES        " << endl;
+        cout << "\tMENU INFORMES" << endl;
         cout << "--------------------------------" << endl;
         cout << "1 - RECAUDACION TOTAL POR PELICULA" << endl;
         cout << "2 - RECAUDACION TOTAL POR SALA" << endl;
@@ -485,7 +485,7 @@ void menuInformes(ArchivoPelicula &arcPeli, ArchivoSala &arcSala, ArchivoFuncion
         cout << "4 - OCUPACION DE CADA FUNCION" << endl;
         cout << "--------------------------------" << endl;
         cout << "0 - VOLVER" << endl;
-        cout << "Opcion: ";
+        cout << "OPCION: ";
         opc = leerEntero();
 
         switch(opc)
