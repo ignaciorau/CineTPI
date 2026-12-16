@@ -189,8 +189,11 @@ void ArchivoVenta::listarPorMonto()
         }
     }
     system("cls");
+    cout << "LISTADOS DE VENTAS POR MONTO" << endl;
+    cout << "ID\tFUNCION\tASIENTO\tMONTO" << endl;
     for (int m = 0; m < i; m++) {
-        v[m].mostrar();
+        cout << v[m].getIDVenta() << "\t" << v[m].getIDFuncion() << "\t" 
+            << nombreAsiento(v[m].getAsiento()) << "\t$" << v[m].getPrecio() << endl;
     }
     system("pause");
     delete[] v;

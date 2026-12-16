@@ -96,7 +96,6 @@ void Venta::cargar()
 }
 void Venta::mostrar()
 {
-    cout<<"Venta #"<<idTicket<<" | Funcion: "<<idFuncion
-        <<" | Pelicula: "<<idPelicula<<" | Sala: "<<idSala
+    cout<<"ID "<<idTicket<<" | Funcion: "<<idFuncion
         <<" | Asiento: "<<asiento<<" | $"<<precio<<endl;
 }

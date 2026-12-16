@@ -1130,3 +1130,8 @@ const char* nombreTipoSala(int idTipo)
         return "Desconocido";
     }
 }
+
+const char* nombreAsiento(int numero){
+    if (numero < 1 || numero > CAPACIDAD_MAXIMA) return "??";
+    return asientos[numero - 1];
+}
