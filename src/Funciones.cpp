@@ -271,7 +271,7 @@ void menuVentas(ArchivoPelicula &arcPeli, ArchivoFuncion &arcFuncion, ArchivoVen
         cout << "3 - MODIFICAR VENTA" << endl;
         cout << "------------------------------" <<endl;
         cout << "0 - VOLVER" << endl;
-        cout << "Opcion: ";
+        cout << "OPCION: ";
         opc = leerEntero();
         switch (opc)
         {
@@ -510,13 +510,14 @@ void menuPeliculas(ArchivoPelicula &arcPeli, ArchivoFuncion &arcFuncion)
     do
     {
         system("cls");
-        cout << "\n--- MENU PELICULAS ---" << endl;
-        cout << "1. Alta pelicula" << endl;
-        cout << "2. Modificar pelicula" << endl;
-        cout << "3. Eliminar pelicula" << endl;
+        cout << "\tMENU PELICULAS" <<endl;
+        cout << "------------------------------" << endl;
+        cout << "1 - AGREAGAR PELICULA" << endl;
+        cout << "2 - MODIFICAR PELICULA" << endl;
+        cout << "3 - ELIMINAR PELICULA" << endl;
         cout << "------------------------------" <<endl;
-        cout << "0. Volver al menu principal" << endl;
-        cout << "Opcion: ";
+        cout << "0 - VOLVER" << endl;
+        cout << "OPCION: ";
         opc = leerEntero();
         switch (opc)
         {
@@ -548,6 +549,7 @@ void menuPeliculas(ArchivoPelicula &arcPeli, ArchivoFuncion &arcFuncion)
             if (funcionesActivasPelicula(arcFuncion, id) > 0)
             {
                 cout << "[ERROR] La pelicula tiene funciones activas. Elimine primero esas funciones." <<endl;
+                system ("pause");
             }
             else if (arcPeli.bajaLogica(id))
             {
@@ -589,13 +591,14 @@ void menuSalas(ArchivoSala &arcSala, ArchivoFuncion &arcFuncion)
     do
     {
         system("cls");
-        cout << "\n--- MENU SALAS ---" << endl;
-        cout << "1. Agregar sala" << endl;
-        cout << "2. Modificar sala" << endl;
-        cout << "3. Eliminar sala" << endl;
+        cout << "\tMENU SALAS"<< endl;
+        cout << "------------------------------" << endl;
+        cout << "1 - AGREGAR SALA" << endl;
+        cout << "2 - MODIFICAR SALA" << endl;
+        cout << "3 - ELIMINAR SALA" << endl;
         cout << "------------------------------" <<endl;
-        cout << "0. Volver al menu principal" << endl;
-        cout << "Opcion: ";
+        cout << "0 - VOLVER" << endl;
+        cout << "OPCION: ";
         opc = leerEntero();
         switch (opc)
         {
@@ -654,13 +657,14 @@ void menuFunciones(ArchivoFuncion &arcFuncion, ArchivoPelicula &arcPeli, Archivo
     do
     {
         system("cls");
-        cout << "\n--- MENÚ FUNCIONES ---" << endl;
+        cout << "\tMENU FUNCIONES"<<endl;
+        cout << "------------------------------" << endl;
         cout << "1 - AGREGAR FUNCION" << endl;
         cout << "2 - MODIFICAR FUNCION" << endl;
         cout << "3 - ELIMINAR FUNCION" << endl;
         cout << "------------------------------" <<endl;
         cout << "0 - VOLVER" << endl;
-        cout << "Opcion: ";
+        cout << "OPCION: ";
         opc = leerEntero();
         switch (opc)
         {
@@ -849,7 +853,7 @@ void menuRestaurar()
     do
     {
         system("cls");
-        cout << "RESTAURAR COPIA DE SEGURIDAD" <<endl;
+        cout << "\tRESTAURAR COPIA DE SEGURIDAD" <<endl;
         cout << "----------------------------------" <<endl;
         cout << "1 - PELICULAS" <<endl;
         cout << "2 - SALAS" <<endl;
@@ -952,7 +956,7 @@ void menuConfiguraciones()
     do
     {
         system("cls");
-        cout << "     MENU CONFIGURACION     " <<endl;
+        cout << "MENU CONFIGURACION" <<endl;
         cout << "-------------------------------" <<endl;
         cout << "1 - REALIZAR COPIA DE SEGURIDAD" <<endl;
         cout << "2 - RESTAURAR COPIA DE SEGURIDAD" <<endl;
@@ -985,7 +989,7 @@ void menuConsultas(ArchivoPelicula &arcPeli, ArchivoFuncion &arcFuncion, Archivo
     do
     {
         system("cls");
-        cout << "          MENU CONSULTAS       " <<endl;
+        cout << "\tMENU CONSULTAS" <<endl;
         cout << "-------------------------------" <<endl;
         cout << "1 - PELICULAS POR GENERO" <<endl;
         cout << "2 - PELICULAS POR TITULO" <<endl;
@@ -1051,7 +1055,7 @@ void menuListados(ArchivoPelicula &arcPeli, ArchivoSala &arcSala, ArchivoFuncion
     do
     {
         system("cls");
-        cout << "          MENU LISTADOS        " <<endl;
+        cout << "\tMENU LISTADOS" <<endl;
         cout << "-------------------------------" <<endl;
         cout << "1 - PELICULAS POR TITULO" <<endl;
         cout << "2 - PELICULAS POR DURACION" <<endl;

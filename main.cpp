@@ -32,7 +32,7 @@ int main() {
         cout << "8 - CONFIGURACION" << endl;
         cout << "--------------------------------" << endl;
         cout << "0 - SALIR" << endl;
-        cout << "Opcion: ";
+        cout << "OPCION: ";
         opc = leerEntero();
         switch (opc) {
             case 1:

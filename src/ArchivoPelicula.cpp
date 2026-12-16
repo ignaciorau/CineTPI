@@ -275,11 +275,14 @@ void ArchivoPelicula::listarPorGenero()
     /// orden por genero
     for (int j = 0; j < cantidad - 1;j++){
         for(int k = 0; k < cantidad - 1 - j; k++){
-            if(v[k].getIDGenero() > v[k + 1].getIDGenero()) {
-                Pelicula aux = v[k];
-                v[k] = v[k + 1];
-                v[k + 1] = aux;
-            }
+                const char* gen1 = Genero::nombre(v[k].getIDGenero());
+                const char* gen2 = Genero::nombre(v[k+1].getIDGenero());
+                int cmp = strcmp(gen1, gen2);
+                if(cmp > 0 || (cmp == 0 && strcmp(v[k].getTitulo(), v[k+1].getTitulo())>0)){
+                    Pelicula aux = v[k];
+                    v[k]=v[k+1];
+                    v[k+1] = aux;
+                }
         }
     }
     system("cls");
