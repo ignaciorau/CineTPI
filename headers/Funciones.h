@@ -21,4 +21,3 @@ void menuRestaurar();
 bool copiarBinario(const char* origen, const char* destino);
 bool confirmarAleatorio();
 bool confirmarVenta(float total);
-const char* nombreAsiento(int numero);

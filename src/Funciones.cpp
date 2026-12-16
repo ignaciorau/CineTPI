@@ -329,8 +329,11 @@ void modificarVenta(ArchivoVenta &arcVentas, ArchivoFuncion &arcFuncion, Archivo
     cout << "============================================"<<endl;
 
     int idVenta;
-    cout << "ID de venta a modificar: ";
+    arcVentas.listarTodos();
+    cout << endl;
+    cout << "ID de venta a modificar (0 - para volver): ";
     idVenta = leerEntero();
+    if (idVenta == 0) return;
     int posVenta = arcVentas.buscarPorID(idVenta);
     if(posVenta == -1)
     {
@@ -512,7 +515,7 @@ void menuPeliculas(ArchivoPelicula &arcPeli, ArchivoFuncion &arcFuncion)
         system("cls");
         cout << "\tMENU PELICULAS" <<endl;
         cout << "------------------------------" << endl;
-        cout << "1 - AGREAGAR PELICULA" << endl;
+        cout << "1 - AGREGAR PELICULA" << endl;
         cout << "2 - MODIFICAR PELICULA" << endl;
         cout << "3 - ELIMINAR PELICULA" << endl;
         cout << "------------------------------" <<endl;
@@ -527,9 +530,13 @@ void menuPeliculas(ArchivoPelicula &arcPeli, ArchivoFuncion &arcFuncion)
             break;
         case 2:
         {
+            system("cls");
+            arcPeli.listarTodos();
+            cout << endl;
             int id;
-            cout << "ID a modificar: ";
+            cout << "ID a modificar (0 - para volver): ";
             id = leerEntero();
+            if (id == 0) return;
             if (arcPeli.modificarPorId(id))
             {
                 cout << "Pelicula modificada." << endl;
@@ -608,6 +615,9 @@ void menuSalas(ArchivoSala &arcSala, ArchivoFuncion &arcFuncion)
             break;
         case 2:
         {
+            system("cls");
+            arcSala.listarTodos();
+            cout << endl;
             int id;
             cout << "ID a modificar: ";
             id = leerEntero();
@@ -674,9 +684,13 @@ void menuFunciones(ArchivoFuncion &arcFuncion, ArchivoPelicula &arcPeli, Archivo
             break;
         case 2:
         {
+            system("cls");
+            arcFuncion.listarTodos();
+            cout << endl;
             int id;
-            cout << "ID a modificar: ";
+            cout << "ID a modificar (0 - para volver): ";
             id = leerEntero();
+            if (id == 0) return;
             if (arcFuncion.modificarPorId(id, arcPeli, arcSala))
             {
                 cout << "Funcion modificada." << endl;
@@ -1133,9 +1147,4 @@ const char* nombreTipoSala(int idTipo)
     default:
         return "Desconocido";
     }
-}
-
-const char* nombreAsiento(int numero){
-    if (numero < 1 || numero > CAPACIDAD_MAXIMA) return "??";
-    return asientos[numero - 1];
 }

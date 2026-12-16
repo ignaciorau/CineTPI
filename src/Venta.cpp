@@ -3,6 +3,7 @@
 #include <iostream>
 #include <cstdio>
 #include <cstring>
+#include "Funciones.h"
 using namespace std;
 
 Venta::Venta()
@@ -96,6 +97,7 @@ void Venta::cargar()
 }
 void Venta::mostrar()
 {
-    cout<<"ID "<<idTicket<<" | Funcion: "<<idFuncion
+    cout<<"ID #"<<idTicket<<" | Funcion: "<<idFuncion
+        <<" | Sala: "<<nombreTipoSala(idSala)
         <<" | Asiento: "<<asiento<<" | $"<<precio<<endl;
 }
